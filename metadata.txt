@@ -1,0 +1,9 @@
+[general]
+name=RINEX To SHP
+description=Scanner récursif de dossiers RINEX et conversion en points GNSS
+about=Développé par Khalid Lahjouji pour l'import géodésique.
+version=1.0
+qgisMinimumVersion=3.0
+author=Khalid Lahjouji
+email=khalid.lahjouji@gmail.com
+category=Vector
